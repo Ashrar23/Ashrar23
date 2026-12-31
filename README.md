@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" width="100%" alt="Ashrar Ahmed F, Flutter and React developer in Abu Dhabi"></p>
+<p align="center"><img src="banner-terminal.svg" width="100%" alt="Ashrar Ahmed F, Flutter and React developer in Abu Dhabi: live video, maps and BLE"></p>
 
 <p align="center">
   <a href="https://ashrar-ahmed.asrarflutterdev.workers.dev"><b>Portfolio</b></a>
