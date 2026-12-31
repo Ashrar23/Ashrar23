@@ -1,37 +1,61 @@
-<p align="center"><img src="banner.svg" width="80%" alt="Hello, I'm Ashrar Ahmed F. I build real-time apps."></p>
+<p align="center"><img src="banner.svg" width="100%" alt="Ashrar Ahmed F, Flutter and React developer in Abu Dhabi"></p>
 
-<br>
+<p align="center">
+  <a href="https://ashrar-ahmed.asrarflutterdev.workers.dev"><b>Portfolio</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/asrar-ahmed-5ba36a18a"><b>LinkedIn</b></a>
+</p>
 
-I'm a Flutter and React developer in Abu Dhabi 🇦🇪
+## About
 
-**About me**
+I'm a software developer based in Abu Dhabi with a Flutter-first background and growing React expertise. I started in native Android in 2019, moved to cross-platform apps in 2021, and today I build real-time systems: live video streaming, interactive maps and Bluetooth device communication.
 
-- 💼 Software Developer (Flutter & React) at Etimad Research and Development
+I have shipped apps to both the App Store and Google Play, and worked with Python/Django backends and AI/ML along the way.
 
-- 📱 Apps released on Google Play and the App Store
+## Experience
 
-- 🎥 I like real-time work: live video, maps and Bluetooth devices
+**Software Developer (Flutter & React)** · Etimad Research and Development · *2024 – Present*
+- Building a real-time surveillance and monitoring app for web and iOS
+- Low-latency live camera video with RTSP and WebRTC, plus PTZ camera controls
+- Live map tracking of cameras and assets over REST and WebSocket APIs
+- React web apps: an interactive maps product and a visitor management system
 
-- 🍽️ Built Elai POS, an offline-first restaurant POS
+**Flutter Developer** · German Experts · *2021 – 2024*
+- Built the company's main customer-facing app
+- Loyalty, car rental, recovery request, car buying and service history apps
+- Stock inventory app using Zebra handheld barcode scanners
+- Designed UI/UX in Figma; published to Google Play and the App Store
 
-- 🌐 More on [my portfolio](https://ashrar-ahmed.asrarflutterdev.workers.dev)
+**Android Developer** · Rumooz Technologies, Chennai · *2019 – 2021*
+- Native Android apps in Java and Kotlin
 
-<code><img height="20" alt="Flutter" title="Flutter" src="https://skillicons.dev/icons?i=flutter"></code>
-<code><img height="20" alt="Dart" title="Dart" src="https://skillicons.dev/icons?i=dart"></code>
-<code><img height="20" alt="React" title="React" src="https://skillicons.dev/icons?i=react"></code>
-<code><img height="20" alt="Kotlin" title="Kotlin" src="https://skillicons.dev/icons?i=kotlin"></code>
-<code><img height="20" alt="Python" title="Python" src="https://skillicons.dev/icons?i=py"></code>
-<code><img height="20" alt="Django" title="Django" src="https://skillicons.dev/icons?i=django"></code>
-<code><img height="20" alt="PostgreSQL" title="PostgreSQL" src="https://skillicons.dev/icons?i=postgres"></code>
+## Selected projects
 
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=Ashrar23&show_icons=true&theme=buefy&hide_border=true" alt="GitHub stats"> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashrar23&layout=compact&theme=buefy&hide_border=true" alt="Top languages"> |
-| --- | --- |
+| Project | About | Built with |
+|:--|:--|:--|
+| 🍽️&nbsp;**Elai&nbsp;POS** | Offline-first restaurant POS for cashier, waiter and owner. Live order sync, Bluetooth receipt and kitchen printing, GST billing. | Flutter · Riverpod · Isar · Supabase |
+| ❤️&nbsp;**BLE&nbsp;Communicator** | Streams live blood pressure readings from a Bluetooth wearable. | Flutter · BLE · Pigeon |
+| 🩺&nbsp;**Doctor&nbsp;Dashboard** | Healthcare platform built end to end, including data models and architecture. | React · Django · PostgreSQL |
+| 🤖&nbsp;[**jobhunt-agent**](https://github.com/Ashrar23/jobhunt-agent) | Daily job scans, resume tailoring and application tracking. | Claude Code |
+| 🌿&nbsp;[**Leaf&nbsp;Disease**](https://github.com/Ashrar23/leaf_disease_detection) | Detects plant diseases from leaf images with a CNN. | Python |
+| 🎭&nbsp;[**Face&nbsp;Emotion**](https://github.com/Ashrar23/face_emotion_detection) | Detects faces in a photo and predicts their emotion. | Python · Streamlit |
 
-#### Top Repositories
+## Toolbox
 
-<a href="https://github.com/Ashrar23/jobhunt-agent"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Ashrar23&repo=jobhunt-agent&theme=buefy" alt="jobhunt-agent"></a>
-<a href="https://github.com/Ashrar23/ashrar-cinematic-portfolio"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Ashrar23&repo=ashrar-cinematic-portfolio&theme=buefy" alt="ashrar-cinematic-portfolio"></a>
+| | |
+|:--|:--|
+| **Mobile & web** | <img height="36" src="https://skillicons.dev/icons?i=flutter,dart,react,kotlin,java" alt="Flutter, Dart, React, Kotlin, Java"> |
+| **Backend** | <img height="36" src="https://skillicons.dev/icons?i=py,django,postgres,graphql,docker" alt="Python, Django, PostgreSQL, GraphQL, Docker"> |
+| **Design & tools** | <img height="36" src="https://skillicons.dev/icons?i=figma,git,github,gitlab" alt="Figma, Git, GitHub, GitLab"> |
+| **Real-time** | WebRTC · RTSP · WebSocket · BLE |
+| **State management** | GetX · Riverpod · Bloc · Cubit · Provider |
 
-<br><br>
+## More
 
-<a href="https://linkedin.com/in/asrar-ahmed-5ba36a18a"><img align="right" height="22" alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin"></a>
+🎓 BCA, Computer Application · Mohamed Sathak College, Chennai (2015 – 2018)<br>
+📜 Artificial Intelligence & Machine Learning certification · GUVi<br>
+🗣️ English (advanced) · Tamil (native)
+
+---
+
+<p align="center"><sub>Open to talking about Flutter, React and real-time apps.</sub></p>
