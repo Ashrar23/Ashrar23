@@ -1,29 +1,37 @@
-# Hi, I'm Ashrar 👋
+<p align="center"><img src="banner.svg" width="80%" alt="Hello, I'm Ashrar Ahmed F. I build real-time apps."></p>
 
-**Flutter & React developer in Abu Dhabi.** I build mobile and web apps, mostly the real-time kind: live video, interactive maps and Bluetooth devices.
+<br>
 
-[Portfolio](https://ashrar-ahmed.asrarflutterdev.workers.dev) · [LinkedIn](https://linkedin.com/in/asrar-ahmed-5ba36a18a)
+I'm a Flutter and React developer in Abu Dhabi 🇦🇪
 
-### What I work on
-- 📹 A surveillance and monitoring app in Flutter, with RTSP/WebRTC streaming, PTZ camera controls and live maps
-- 🗺️ React web apps: interactive maps and visitor management
-- 📱 Android and iOS apps, with releases on Google Play and the App Store
+**About me**
 
-### Projects
-| Project | What it does | Built with |
-|---|---|---|
-| **Elai POS** *(private code)* | Offline-first restaurant POS for cashier, waiter and owner, with Bluetooth receipt and kitchen printing | Flutter, Riverpod, Isar, Supabase |
-| **Spend tracker** *(private code)* | Android app that turns bank SMS into spent and received totals | Flutter, Kotlin |
-| **BLE Communicator** | Live blood pressure readings from a wearable | Flutter, BLE, Pigeon |
-| **[jobhunt-agent](https://github.com/Ashrar23/jobhunt-agent)** | Job-search agent: daily scans, resume tailoring, application tracking | Claude Code |
+- 💼 Software Developer (Flutter & React) at Etimad Research and Development
 
-### Tools
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
+- 📱 Apps released on Google Play and the App Store
+
+- 🎥 I like real-time work: live video, maps and Bluetooth devices
+
+- 🍽️ Built Elai POS, an offline-first restaurant POS
+
+- 🌐 More on [my portfolio](https://ashrar-ahmed.asrarflutterdev.workers.dev)
+
+<code><img height="20" alt="Flutter" title="Flutter" src="https://skillicons.dev/icons?i=flutter"></code>
+<code><img height="20" alt="Dart" title="Dart" src="https://skillicons.dev/icons?i=dart"></code>
+<code><img height="20" alt="React" title="React" src="https://skillicons.dev/icons?i=react"></code>
+<code><img height="20" alt="Kotlin" title="Kotlin" src="https://skillicons.dev/icons?i=kotlin"></code>
+<code><img height="20" alt="Python" title="Python" src="https://skillicons.dev/icons?i=py"></code>
+<code><img height="20" alt="Django" title="Django" src="https://skillicons.dev/icons?i=django"></code>
+<code><img height="20" alt="PostgreSQL" title="PostgreSQL" src="https://skillicons.dev/icons?i=postgres"></code>
+
+| <img align="center" src="https://github-readme-stats.vercel.app/api?username=Ashrar23&show_icons=true&theme=buefy&hide_border=true" alt="GitHub stats"> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashrar23&layout=compact&theme=buefy&hide_border=true" alt="Top languages"> |
+| --- | --- |
+
+#### Top Repositories
+
+<a href="https://github.com/Ashrar23/jobhunt-agent"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Ashrar23&repo=jobhunt-agent&theme=buefy" alt="jobhunt-agent"></a>
+<a href="https://github.com/Ashrar23/ashrar-cinematic-portfolio"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Ashrar23&repo=ashrar-cinematic-portfolio&theme=buefy" alt="ashrar-cinematic-portfolio"></a>
+
+<br><br>
+
+<a href="https://linkedin.com/in/asrar-ahmed-5ba36a18a"><img align="right" height="22" alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin"></a>
