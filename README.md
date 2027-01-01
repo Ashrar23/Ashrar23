@@ -34,7 +34,6 @@ I have shipped apps to both the App Store and Google Play, and worked with Pytho
 | App | About | Built with |
 |:--|:--|:--|
 | 🥛&nbsp;**DairyDesk** | Milk agency management with owner, salesman and counter roles: deliveries, payments, per-shop pricing, credit limits, PDF bills and receipt printing. | Flutter · Supabase · SQLite |
-| 🃏&nbsp;**Ace&nbsp;River** | Chip bank that keeps score for home card games. | Flutter · Lottie |
 | 💸&nbsp;**Spend&nbsp;Tracker** | Android app that turns bank SMS into spent and received totals. | Flutter · Kotlin |
 
 ## Selected projects
